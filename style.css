@@ -1,0 +1,24 @@
+.body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column ;
+    background-color: white;
+    
+
+}
+footer{
+    margin-top: auto;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+
+}
+
+
+.container{
+    background-color:lightcyan;
+    color: black;
+    text-align:center;
+    padding: 10px;
+}
