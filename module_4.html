@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 4 - Bootstrap Content Components Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<main class="container py-4">
+  <header class="mb-5">
+    <p class="text-uppercase text-secondary fw-semibold mb-1">Module 4 live coding</p>
+    <h1 class="display-4">Bootstrap Content Components</h1>
+    <p class="lead">Typography, tables, images, buttons, badges, alerts, list groups, breadcrumbs and cards.</p>
+  </header>
+
+  <!-- 1. TYPOGRAPHY -->
+  <section class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">1. Typography</h2>
+    <h3>This is a normal h3 heading</h3>
+    <h3 class="h5">This is still an h3, but it looks like h5</h3>
+    <p class="h5">This is a paragraph that looks like h5</p>
+    <p class="display-5">Display heading</p>
+    <p class="lead">A lead paragraph is slightly larger and lighter.</p>
+    <p>Normal text with a <mark>highlighted word</mark> and <small>small print</small>.</p>
+    <figure class="border-start border-4 border-primary ps-3 mt-4">
+      <blockquote class="blockquote">
+        <p class="fst-italic">That brain of mine is something more than merely mortal, as time will show.</p>
+      </blockquote>
+      <figcaption class="blockquote-footer mb-0">Ada Lovelace, <cite>Notes</cite></figcaption>
+    </figure>
+    <ul class="list-unstyled mt-3">
+      <li>No bullet one</li><li>No bullet two</li>
+    </ul>
+    <ul class="list-inline">
+      <li class="list-inline-item"><a href="#tables">Tables</a></li>
+      <li class="list-inline-item"><a href="#buttons">Buttons</a></li>
+      <li class="list-inline-item"><a href="#cards">Cards</a></li>
+    </ul>
+  </section>
+
+  <!-- 2. TABLE -->
+  <section id="tables" class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">2. Responsive table</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-hover align-middle caption-top">
+        <caption>Student skill levels</caption>
+        <thead class="table-dark">
+          <tr><th scope="col">Skill</th><th scope="col">Level</th><th scope="col">Practice task</th></tr>
+        </thead>
+        <tbody class="table-group-divider">
+          <tr><th scope="row">HTML</th><td>Confident</td><td>Build a semantic page</td></tr>
+          <tr><th scope="row">CSS</th><td>Learning</td><td>Style a responsive layout</td></tr>
+          <tr><th scope="row">Bootstrap</th><td>Practising</td><td>Build reusable components</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 3. IMAGES AND FIGURES -->
+  <section class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">3. Images and figures</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <img class="img-fluid rounded" alt="Blue abstract landscape placeholder"
+             src="https://placehold.co/600x400/0d6efd/ffffff?text=img-fluid">
+        <p class="small mt-2">.img-fluid .rounded</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <img class="img-fluid img-thumbnail" alt="Green abstract landscape placeholder"
+             src="https://placehold.co/600x400/198754/ffffff?text=thumbnail">
+        <p class="small mt-2">.img-thumbnail</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <img class="img-fluid rounded-circle" alt="Orange circular placeholder"
+             src="https://placehold.co/400x400/f59f00/ffffff?text=Circle">
+        <p class="small mt-2">.rounded-circle</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <figure class="figure d-block mb-0">
+          <img class="figure-img img-fluid rounded" alt="Purple abstract figure placeholder"
+               src="https://placehold.co/600x400/6f42c1/ffffff?text=Figure">
+          <figcaption class="figure-caption text-end">A figure caption.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BUTTONS -->
+  <section id="buttons" class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">4. Buttons and button groups</h2>
+    <div class="d-flex flex-wrap gap-2 mb-3">
+      <button type="button" class="btn btn-primary">Primary</button>
+      <button type="button" class="btn btn-outline-primary">Outline</button>
+      <button type="button" class="btn btn-success btn-lg">Large success</button>
+      <button type="button" class="btn btn-outline-danger btn-sm">Small danger</button>
+      <button type="button" class="btn btn-secondary" disabled>Disabled</button>
+      <a href="#cards" class="btn btn-link">Go to cards</a>
+    </div>
+    <div class="btn-group" role="group" aria-label="Choose a category">
+      <input type="radio" class="btn-check" name="demoCategory" id="all" autocomplete="off" checked>
+      <label class="btn btn-outline-primary" for="all">All</label>
+      <input type="radio" class="btn-check" name="demoCategory" id="web" autocomplete="off">
+      <label class="btn btn-outline-primary" for="web">Web</label>
+      <input type="radio" class="btn-check" name="demoCategory" id="design" autocomplete="off">
+      <label class="btn btn-outline-primary" for="design">Design</label>
+    </div>
+  </section>
+
+  <!-- 5. BADGES AND ALERTS -->
+  <section class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">5. Badges and alerts</h2>
+    <p>Project categories:
+      <span class="badge text-bg-primary">Web</span>
+      <span class="badge text-bg-secondary rounded-pill">Design</span>
+      <span class="badge text-bg-success">Completed</span>
+    </p>
+    <div class="alert alert-success" role="alert">
+      <strong>Success!</strong> Your work has been saved.
+      <a href="#cards" class="alert-link">View the cards</a>.
+    </div>
+    <div class="alert alert-warning" role="alert">
+      <h3 class="alert-heading h5">Heads up</h3>
+      <p class="mb-0">Some project links are still examples.</p>
+    </div>
+  </section>
+
+  <!-- 6. LIST GROUPS AND BREADCRUMB -->
+  <section class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">6. List groups and breadcrumbs</h2>
+    <ul class="list-group mb-4">
+      <li class="list-group-item active" aria-current="true">Current course</li>
+      <li class="list-group-item">HTML and CSS</li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        Bootstrap <span class="badge text-bg-primary rounded-pill">3</span>
+      </li>
+    </ul>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item"><a href="#cards">Projects</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Bootstrap</li>
+      </ol>
+    </nav>
+  </section>
+
+  <!-- 7. CARDS -->
+  <section id="cards" class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">7. Cards and responsive grid</h2>
+    <p>One column on phones, two from md, three from lg. Resize the browser to see it.</p>
+    <div id="projectGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col">
+        <article class="card h-100">
+          <img src="https://placehold.co/800x450/0d6efd/ffffff?text=Portfolio"
+               class="card-img-top" alt="Portfolio project placeholder">
+          <div class="card-body">
+            <span class="badge text-bg-primary mb-2">Web</span>
+            <h3 class="card-title h5">Portfolio Website</h3>
+            <p class="card-text">A responsive personal website built with HTML, CSS and Bootstrap.</p>
+          </div>
+          <div class="card-footer"><a href="#" class="btn btn-sm btn-outline-primary">View project</a></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card h-100 card--featured">
+          <img src="https://placehold.co/800x450/198754/ffffff?text=Dashboard"
+               class="card-img-top" alt="Dashboard project placeholder">
+          <div class="card-body">
+            <span class="badge text-bg-success mb-2">Featured</span>
+            <h3 class="card-title h5">Analytics Dashboard</h3>
+            <p class="card-text">A dashboard concept showing charts, metrics and summaries.</p>
+          </div>
+          <div class="card-footer"><a href="#" class="btn btn-sm btn-outline-primary">View project</a></div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="card h-100">
+          <img src="https://placehold.co/800x450/6f42c1/ffffff?text=Mobile+App"
+               class="card-img-top" alt="Mobile app project placeholder">
+          <div class="card-body">
+            <span class="badge text-bg-secondary mb-2">Design</span>
+            <h3 class="card-title h5">Mobile App UI</h3>
+            <p class="card-text">A clean interface concept for a simple mobile application.</p>
+          </div>
+          <div class="card-footer"><a href="#" class="btn btn-sm btn-outline-primary">View project</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. HORIZONTAL CARD -->
+  <section class="mb-5">
+    <h2 class="h6 text-uppercase text-secondary">8. Horizontal card</h2>
+    <div class="card">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="https://placehold.co/800x600/343a40/ffffff?text=Horizontal"
+               class="img-fluid rounded-start w-100 h-100 object-fit-cover"
+               alt="Horizontal card placeholder">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h3 class="card-title h5">A horizontal card</h3>
+            <p class="card-text">The nested row and columns split the image and text on medium screens and above.</p>
+            <a href="#" class="btn btn-primary">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<style>
+  /* The old project-specific .card rules are deliberately NOT used.
+     Bootstrap owns .card. Keep only a small modifier using Bootstrap variables. */
+  .card--featured {
+    --bs-card-border-color: #f0ad00;
+    --bs-card-border-width: 2px;
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
